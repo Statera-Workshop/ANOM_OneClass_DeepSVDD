@@ -1,0 +1,16 @@
+{
+ "name": "anom_deepsvdd",
+ "group": "ANOM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.6746,
+ "chance": 0.5,
+ "first10_loss": 0.00035,
+ "last10_loss": 1e-05,
+ "gpu_h": 0.005,
+ "gpu": "1",
+ "date": "2026-12-14 08:22",
+ "notes": "Deep SVDD (Ruff et al. 2018): one-class, bias-free CNN, centre from initial mean; normal train 7433, test 6699 (4848 anomalies); steps 3000"
+}
